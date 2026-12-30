@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:31:20Z",
-  "source_modified_at": "December 28, 2026 10:21 AM",
+  "generated_at": "2026-12-30T01:39:28Z",
+  "source_modified_at": "December 29, 2026 2:05 AM",
   "league": {
     "season_id": 6751,
     "category": "MOA",
@@ -158,18 +158,18 @@
   ],
   "schedule": [
     {
-      "id": "2026-12-28T19:00:00-05:00|Turf Kings|Royal FC",
-      "date_label": "Monday, December 28, 2026",
-      "time_label": "7:00-8:00 PM",
-      "start": "2026-12-28T19:00-05:00",
-      "end": "2026-12-28T20:00-05:00",
+      "id": "2027-01-04T21:30:00-05:00|Turf Kings|Ballz Deep FC",
+      "date_label": "Monday, January 4, 2027",
+      "time_label": "9:30-10:30 PM",
+      "start": "2027-01-04T21:30-05:00",
+      "end": "2027-01-04T22:30-05:00",
       "home": "Turf Kings",
       "home_colour": "Black",
-      "away": "Royal FC",
-      "away_colour": "Blue",
-      "location": "DOME 1/THE PITCH",
+      "away": "Ballz Deep FC",
+      "away_colour": "White",
+      "location": "DOME 3",
       "map_url": "https://www.google.ca/maps/place/43.380500793457,-79.756172180176",
-      "notes": "T01 - Regular Season Seeding",
+      "notes": "T04 - Regular Season Semifinal 1",
       "type": "PL",
       "expected_played_after": 10,
       "status": "upcoming"
